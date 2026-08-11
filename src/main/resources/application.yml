@@ -1,9 +1,9 @@
 spring:
   datasource:
-    url: jdbc:postgresql://neondb_owner:npg_9bwyxp8KJdkj@ep-dry-sun-azldlnu9-pooler.c-3.ap-southeast-1.aws.neon.tech/neondb?sslmode=require&channel_binding=require
-    #username: root
-    #password: 123456
     driver-class-name: org.postgresql.Driver
+    url: "jdbc:postgresql://neondb_owner:npg_9bwyxp8KJdkj@ep-dry-sun-azldlnu9-pooler.c-3.ap-southeast-1.aws.neon.tech/neondb?sslmode=require&currentSchema=a5"
+    username: neondb_owner
+    password: npg_9bwyxp8KJdkj
     tomcat:
       max-active: 20
       max-idle: 8
